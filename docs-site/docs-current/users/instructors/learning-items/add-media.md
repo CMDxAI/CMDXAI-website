@@ -2,6 +2,7 @@
 id: add-media
 title: Add a video
 sidebar_label: Add a video
+description: Add a video to a course section from YouTube, Vimeo, another video site or an uploaded file, and set how much learners must watch to complete it.
 sidebar_position: 2
 doc_type: how-to
 audience: users

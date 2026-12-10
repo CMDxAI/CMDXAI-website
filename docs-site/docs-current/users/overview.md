@@ -2,6 +2,7 @@
 id: overview
 title: User overview
 sidebar_label: Overview
+description: Learn how instructors create a course, add learning items, enroll learners and grade work, and how learners take a course and check their grades.
 sidebar_position: 1
 doc_type: explanation
 audience: users

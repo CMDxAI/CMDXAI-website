@@ -2,6 +2,7 @@
 id: authentication
 title: Authenticate API requests
 sidebar_label: Authentication
+description: Authenticate with the CMDX API by signing in with an email and password, sending the token with each request, and refreshing or revoking it.
 sidebar_position: 1
 doc_type: how-to
 audience: developers

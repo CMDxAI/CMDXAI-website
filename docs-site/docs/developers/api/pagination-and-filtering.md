@@ -2,6 +2,7 @@
 id: pagination-and-filtering
 title: Pagination and filtering
 sidebar_label: Pagination and filtering
+description: Page, sort, search and filter results from CMDX API list endpoints, and find the endpoints that use a different paging scheme.
 sidebar_position: 2
 doc_type: reference
 audience: developers

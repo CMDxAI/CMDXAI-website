@@ -2,6 +2,7 @@
 id: learning-item-contract
 title: Learning item contract
 sidebar_label: Learning item contract
+description: Implement the ContentTypeProvider interface to connect a learning item type to CMDX, with its methods, progress signals and completion criteria.
 sidebar_position: 2
 doc_type: reference
 audience: developers

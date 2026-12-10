@@ -2,6 +2,7 @@
 id: plugin-system
 title: Plugin system
 sidebar_label: Plugin system
+description: Understand how CMDX plugins are found, declared in a manifest, installed, enabled and loaded, and how per-tenant plugins are kept apart.
 sidebar_position: 3
 doc_type: explanation
 audience: developers

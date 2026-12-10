@@ -2,6 +2,7 @@
 id: overview
 title: Developer overview
 sidebar_label: Overview
+description: Understand how CMDX is put together, from the Python backend and REST API to the TypeScript app for web, iOS and Android, plugins and tenants.
 sidebar_position: 1
 doc_type: explanation
 audience: developers

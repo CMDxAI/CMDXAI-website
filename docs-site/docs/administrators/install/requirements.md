@@ -2,6 +2,7 @@
 id: requirements
 title: Requirements
 sidebar_label: Requirements
+description: Check the hardware, software and service requirements for CMDX before you install it, with Docker Compose or for production use.
 sidebar_position: 1
 doc_type: reference
 audience: administrators

@@ -2,6 +2,7 @@
 id: add-training
 title: Add an instructor-led training
 sidebar_label: Add a training
+description: Add an instructor-led training to a course, schedule online or on-site sessions, enroll learners, take attendance and decide when learners complete it.
 sidebar_position: 9
 doc_type: how-to
 audience: users

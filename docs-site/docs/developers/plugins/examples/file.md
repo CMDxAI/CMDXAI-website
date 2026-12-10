@@ -2,6 +2,7 @@
 id: file
 title: File learning items
 sidebar_label: File
+description: Understand how the file learning item type is built in CMDX, as a worked example for developers who write their own learning item type.
 sidebar_position: 3
 doc_type: explanation
 audience: developers

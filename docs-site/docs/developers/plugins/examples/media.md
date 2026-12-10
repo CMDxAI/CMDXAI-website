@@ -2,6 +2,7 @@
 id: media
 title: Media learning items
 sidebar_label: Media
+description: Understand how the media learning item type is built in CMDX, as a worked example for developers who write their own learning item type.
 sidebar_position: 2
 doc_type: explanation
 audience: developers

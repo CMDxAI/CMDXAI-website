@@ -2,6 +2,7 @@
 id: capability-catalog
 title: Capability catalog
 sidebar_label: Capability catalog
+description: Register capabilities for a CMDX module or plugin, and understand how start-up reconciles them with the database and marks old ones stale.
 sidebar_position: 8
 doc_type: reference
 audience: developers

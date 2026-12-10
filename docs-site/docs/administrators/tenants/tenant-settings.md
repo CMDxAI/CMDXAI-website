@@ -2,6 +2,7 @@
 id: tenant-settings
 title: Tenant settings
 sidebar_label: Tenant settings
+description: Look up the settings that each CMDX tenant has, as a reference for tenant and system administrators who configure tenants on an install.
 sidebar_position: 2
 doc_type: reference
 audience: administrators

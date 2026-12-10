@@ -2,6 +2,7 @@
 id: add-html-page
 title: Add an HTML page
 sidebar_label: Add an HTML page
+description: Add a reading page written in HTML to a course section, check it in preview, and learn which HTML CMDX keeps and how learners complete the page.
 sidebar_position: 7
 doc_type: how-to
 audience: users

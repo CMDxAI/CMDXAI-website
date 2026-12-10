@@ -2,6 +2,7 @@
 id: glossary
 title: Glossary
 sidebar_label: Glossary
+description: Look up the terms used across CMDX and its documentation, such as tenant, learning item, placement and mastery, and the names other systems use for them.
 sidebar_position: 3
 doc_type: reference
 audience: all

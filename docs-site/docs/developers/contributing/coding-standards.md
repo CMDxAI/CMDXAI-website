@@ -2,6 +2,7 @@
 id: coding-standards
 title: Follow the coding standards
 sidebar_label: Coding standards
+description: Follow the CMDX coding standards for code style, tests and commit messages when you contribute changes to the CMDX code.
 sidebar_position: 2
 doc_type: how-to
 audience: developers
