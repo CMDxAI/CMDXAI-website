@@ -38,6 +38,14 @@ button{font-family:inherit}
 .link-dark[data-soon] span{font-size:12px;opacity:.8}
 .soon-line{margin:0;font-size:14px;line-height:1.5}
 .soon-line a{color:inherit;font-weight:500;text-decoration:underline;text-underline-offset:2px;white-space:nowrap}
+/* Live demo: the one product link that works today, so it gets the primary colour and a live dot. */
+.btn-live{gap:10px}
+.live-dot{position:relative;width:8px;height:8px;border-radius:50%;background:#13803f}
+.live-dot::after{content:"";position:absolute;inset:0;border-radius:50%;background:inherit;animation:live-ping 1.6s ease-out infinite}
+@keyframes live-ping{to{transform:scale(2.6);opacity:0}}
+.live-arrow{transition:transform .15s}
+.btn-live:hover .live-arrow{transform:translateX(3px)}
+@media (prefers-reduced-motion:reduce){.live-dot::after{animation:none}.live-arrow{transition:none}}
 .hl-bright{color:#714fff}
 
 /* Header */
