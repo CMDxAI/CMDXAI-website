@@ -2,7 +2,7 @@
 
 > CMDX is an open source, multi-tenant learning management system (LMS) for organizations. Organizations can self-host it, change it and extend it. Version 0.5, the first stable release with the source code and downloads, opens on January 1, 2027; the documentation and a live demo are available now.
 
-CMDX covers training management, organization management, training assignment, assessments and evaluations, user management, blended learning, learning plans, certifications, and skills and competency management. One installation hosts many tenants, each with its own departments, members and content. It runs on the web and as an iOS and Android app. AI content generation is planned. License: GPL-3.0.
+CMDX covers training management, organization management, training assignment, assessments and evaluations, user management, blended learning, learning plans, certifications, and skills and competency management. One installation hosts many tenants, each with its own departments, members and content. It runs on the web and as an iOS and Android app. Blended learning, learning plans, certifications, and skills and competency management arrive on February 15, 2027; AI content generation is planned. License: GPL-3.0.
 
 ## Product
 
