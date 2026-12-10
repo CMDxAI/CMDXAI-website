@@ -32,7 +32,8 @@ let track;
 function selectTrack(k) {
   track = TRACKS[k];
   markTrack(k);
-  [['qs-primary', track.primary], ['qs-secondary', track.secondary]].forEach(([id, [href, label]]) => { $(id).href = href; $(id).textContent = label; });
+  // ponytail: links stay off (data-soon in the HTML) until the Jan 2027 release; set $(id).href again then.
+  [['qs-primary', track.primary], ['qs-secondary', track.secondary]].forEach(([id, [, label]]) => { $(id).textContent = label; });
   stepList.replaceChildren(...track.steps.map((s, i) => {
     const b = el('button', 'step-tab');
     b.type = 'button';

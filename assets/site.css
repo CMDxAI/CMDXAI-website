@@ -32,6 +32,12 @@ button{font-family:inherit}
 .btn-light{background:#fff;color:#181818}.btn-light:hover{background:#ebe9ee;color:#181818}
 .btn-lime{background:#e8fd70;color:#181818}.btn-lime:hover{background:#d9ee5a;color:#181818}
 .btn-ring{box-shadow:inset 0 0 0 1px #d0cfd1}
+/* Repo, download and docs buttons stay inert (no href) until the Jan 2027 release. */
+.btn[data-soon],.btn[data-soon]:hover{position:relative;background:#ecebef;color:#6f6b76;box-shadow:none;cursor:not-allowed}
+:has(> .btn[data-soon]){row-gap:16px}
+.link-dark[data-soon]{cursor:not-allowed}
+.link-dark[data-soon]::after{content:" · Coming Jan 2027";font-size:12px;opacity:.8}
+.btn[data-soon]::after{content:"Coming Jan 2027";position:absolute;top:-10px;right:12px;padding:2px 8px;border-radius:9999px;background:#2f1d4d;color:#fff;font-size:11px;font-weight:600;line-height:1.4;white-space:nowrap}
 .hl-bright{color:#714fff}
 
 /* Header */
