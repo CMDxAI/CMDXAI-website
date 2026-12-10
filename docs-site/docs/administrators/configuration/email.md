@@ -12,6 +12,10 @@ tags: [configuration]
 
 Connect CMDX to an SMTP server and send a test email.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

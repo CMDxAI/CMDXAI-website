@@ -12,6 +12,10 @@ tags: [contributing]
 
 Run the backend and frontend locally for development.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

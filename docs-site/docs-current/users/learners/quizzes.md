@@ -12,6 +12,10 @@ tags: [learners]
 
 Answer a quiz and see your result.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

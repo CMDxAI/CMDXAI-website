@@ -12,6 +12,10 @@ tags: [data-model]
 
 The course data model.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

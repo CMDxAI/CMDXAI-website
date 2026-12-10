@@ -12,6 +12,10 @@ tags: [configuration]
 
 Choose where CMDX stores uploaded files.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

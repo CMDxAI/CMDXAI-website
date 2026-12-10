@@ -12,6 +12,10 @@ tags: [install]
 
 Move an install to a newer CMDX build.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

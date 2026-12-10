@@ -12,6 +12,10 @@ tags: [tenants]
 
 Add a new tenant to a CMDX deployment.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

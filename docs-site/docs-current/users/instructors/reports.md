@@ -12,6 +12,10 @@ tags: [instructors]
 
 See and export reports for your courses.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

@@ -12,6 +12,10 @@ tags: [data-model]
 
 The learning item and placement data model.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

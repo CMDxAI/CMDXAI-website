@@ -12,6 +12,10 @@ tags: [contributing]
 
 How CMDX builds are tagged and published.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

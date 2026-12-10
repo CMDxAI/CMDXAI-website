@@ -12,6 +12,10 @@ tags: [learners]
 
 Check your grades for each course.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

@@ -12,6 +12,10 @@ tags: [configuration]
 
 Settings and diagnostics on the developer settings screens.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

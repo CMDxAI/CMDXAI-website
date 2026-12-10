@@ -12,6 +12,10 @@ tags: [install]
 
 Hardware, software and service requirements for CMDX.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::
