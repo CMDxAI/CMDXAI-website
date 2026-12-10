@@ -100,11 +100,12 @@
 .feature-tab{display:flex;align-items:center;gap:16px;min-height:48px;padding:10px 16px;border:0;border-radius:8px;cursor:pointer;text-align:left;font-size:16px;font-weight:500;background:transparent;color:#181818}
 .feature-tab:hover,.feature-tab[aria-selected="true"]{background:#f3ecfe;color:#6840a6}
 .feature-tab-n{font-size:13px;letter-spacing:.08em;width:22px;color:#7a7a7a}
+.feature-panel[hidden]{display:none}
 .feature-panel{flex:999 1 520px;min-width:0;background:#f8f7f9;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;gap:28px;padding:clamp(24px,4vw,40px)}
 .feature-panel h3{margin:0;font-size:clamp(20px,2.2vw,26px);font-weight:500;line-height:1.15;letter-spacing:-.02em;color:#6840a6;text-wrap:balance}
 .feature-desc{display:flex;flex-direction:column;gap:16px}
 .feature-desc p{margin:0;font-size:17px;line-height:1.55;text-wrap:pretty}
-.feature-caps{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.feature-caps{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
 .explore-h2{text-wrap:nowrap}
 .cap{padding:9px 14px;border-radius:9999px;background:#fff;font-size:15px;line-height:1.3}
 
@@ -190,13 +191,87 @@
       <p class="lead">Ten modules cover course delivery, people and roles, assessment and skills. Pick one to see what it does and how it looks.</p>
     </div>
     <div class="explore-body">
-      <div id="feature-tabs" class="feature-tabs" role="tablist" aria-orientation="vertical" aria-label="Platform modules"></div>
-      <div id="feature-panel" class="feature-panel" role="tabpanel">
-        <h3 id="feature-tag">Create, deliver and manage training programs</h3>
+      <div id="feature-tabs" class="feature-tabs" role="tablist" aria-orientation="vertical" aria-label="Platform modules">
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-0" aria-controls="feature-panel-0"><span class="feature-tab-n">01</span><span>Training Management</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-1" aria-controls="feature-panel-1"><span class="feature-tab-n">02</span><span>Organization Management</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-2" aria-controls="feature-panel-2"><span class="feature-tab-n">03</span><span>Training Assignment</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-3" aria-controls="feature-panel-3"><span class="feature-tab-n">04</span><span>AI-Powered Content Generation</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-4" aria-controls="feature-panel-4"><span class="feature-tab-n">05</span><span>Assessments &amp; Evaluations</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-5" aria-controls="feature-panel-5"><span class="feature-tab-n">06</span><span>User Management</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-6" aria-controls="feature-panel-6"><span class="feature-tab-n">07</span><span>Blended Learning</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-7" aria-controls="feature-panel-7"><span class="feature-tab-n">08</span><span>Learning Plans</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-8" aria-controls="feature-panel-8"><span class="feature-tab-n">09</span><span>Certifications</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-9" aria-controls="feature-panel-9"><span class="feature-tab-n">10</span><span>Skills &amp; Competency Management</span></button>
+      </div>
+      <div id="feature-panel-0" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-0" data-clip="training">
+        <h3>Create, deliver and manage training programs</h3>
         <div id="feature-clip"></div>
         <div>
-          <div id="feature-desc" class="feature-desc"></div>
-          <div id="feature-caps" class="feature-caps"></div>
+          <div class="feature-desc"><p>Run your whole training program from one place.</p><p>Create programs, manage courses, assign instructors and schedule sessions, then watch delivery as it happens across departments and teams.</p></div>
+          <ul class="feature-caps"><li class="cap">Course and training program management</li><li class="cap">Training schedules and assignments</li><li class="cap">Training progress monitoring</li><li class="cap">Completion tracking and reporting</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-1" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-1" data-clip="org" hidden>
+        <h3>Your organization, your structure</h3>
+        <div>
+          <div class="feature-desc"><p>Mirror your org chart inside the platform.</p><p>Group employees into departments, teams and business units with reporting lines. Learning is administered centrally, but each department can run its own training.</p></div>
+          <ul class="feature-caps"><li class="cap">Organization and department configuration</li><li class="cap">Team and business unit management</li><li class="cap">Role-based organizational structures</li><li class="cap">Department-specific learning administration</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-2" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-2" data-clip="assign" hidden>
+        <h3>The right training for the right people</h3>
+        <div>
+          <div class="feature-desc"><p>Assign training without spreadsheets.</p><p>Allocate courses by role, department, designation or an individual development plan, so each person sees training that applies to their job.</p></div>
+          <ul class="feature-caps"><li class="cap">Individual and group training assignments</li><li class="cap">Role-based training allocation</li><li class="cap">Training enrollment management</li><li class="cap">Assignment and completion tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-3" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-3" data-clip="ai" hidden>
+        <h3>Draft courses and assessments faster</h3>
+        <div>
+          <div class="feature-desc"><p>Let AI do the first draft.</p><p>Trainers get help producing course outlines, learning materials and quiz questions, then edit and approve before anything reaches a learner.</p></div>
+          <ul class="feature-caps"><li class="cap">AI-assisted course content generation</li><li class="cap">Learning material development</li><li class="cap">Assessment question generation</li><li class="cap">Content refinement and enhancement</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-4" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-4" data-clip="assess" hidden>
+        <h3>Measure what learners actually know</h3>
+        <div>
+          <div class="feature-desc"><p>Check understanding with quizzes and structured evaluations.</p><p>Track scores, see where learners struggle and spot topics that need more training.</p></div>
+          <ul class="feature-caps"><li class="cap">Online quizzes and assessments</li><li class="cap">Learner performance evaluation</li><li class="cap">Assessment results and reporting</li><li class="cap">Training completion validation</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-5" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-5" data-clip="users" hidden>
+        <h3>Every learner in one place</h3>
+        <div>
+          <div class="feature-desc"><p>Keep user administration simple.</p><p>Manage employees, trainers, managers and administrators with the right permissions, and keep each learner record and training history in one place.</p></div>
+          <ul class="feature-caps"><li class="cap">User creation and bulk uploads</li><li class="cap">Role and permission management</li><li class="cap">Learner profiles</li><li class="cap">Training history and activity tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-6" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-6" data-clip="blended" hidden>
+        <h3>Classroom and online, together</h3>
+        <div>
+          <div class="feature-desc"><p>Mix instructor-led sessions with self-paced content.</p><p>Classroom training, virtual sessions and online courses sit in one schedule and one record.</p></div>
+          <ul class="feature-caps"><li class="cap">Instructor-led training</li><li class="cap">Online self-paced courses</li><li class="cap">Hybrid training programs</li><li class="cap">Integrated training schedules</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-7" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-7" data-clip="plans" hidden>
+        <h3>Turn courses into a development path</h3>
+        <div>
+          <div class="feature-desc"><p>Sequence courses into a plan that matches a role or a goal.</p><p>Learners move through the plan step by step and can see what comes next.</p></div>
+          <ul class="feature-caps"><li class="cap">Structured learning paths</li><li class="cap">Role-based learning plans</li><li class="cap">Progressive training programs</li><li class="cap">Learning milestone tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-8" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-8" data-clip="certs" hidden>
+        <h3>Recognize completed learning</h3>
+        <div>
+          <div class="feature-desc"><p>Issue certificates when learners meet the requirements.</p><p>Define what each certification needs, track who holds it and keep the records current.</p></div>
+          <ul class="feature-caps"><li class="cap">Course completion certificates</li><li class="cap">Certification management</li><li class="cap">Employee certification records</li><li class="cap">Certification status tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-9" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-9" data-clip="skills" hidden>
+        <h3>Build a skills-driven workforce</h3>
+        <div>
+          <div class="feature-desc"><p>Go beyond completion counts.</p><p>Define competencies, map skills to roles, find gaps and point people to the training that closes them.</p></div>
+          <ul class="feature-caps"><li class="cap">Skills and competency frameworks</li><li class="cap">Role-to-skill mapping</li><li class="cap">Skill gap identification</li><li class="cap">Skills-based training recommendations</li></ul>
         </div>
       </div>
     </div>
