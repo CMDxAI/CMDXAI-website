@@ -12,6 +12,10 @@ tags: [tenants]
 
 The settings each tenant has.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

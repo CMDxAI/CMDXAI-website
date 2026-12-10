@@ -12,6 +12,10 @@ tags: [identity]
 
 Every permission and where it applies.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

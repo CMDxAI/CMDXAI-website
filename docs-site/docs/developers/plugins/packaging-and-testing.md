@@ -12,6 +12,10 @@ tags: [plugins]
 
 Validate, package and test a plugin before you install it.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

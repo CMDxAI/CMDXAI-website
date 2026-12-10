@@ -12,6 +12,10 @@ tags: [operations]
 
 Check health, metrics and traces for a running install.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

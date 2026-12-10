@@ -12,6 +12,10 @@ tags: [identity]
 
 The built-in roles and what each one can do.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

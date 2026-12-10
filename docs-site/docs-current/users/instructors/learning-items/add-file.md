@@ -12,6 +12,10 @@ tags: [learning-items]
 
 Add a PDF or other file to a course.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

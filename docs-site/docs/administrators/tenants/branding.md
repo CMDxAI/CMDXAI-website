@@ -12,6 +12,10 @@ tags: [tenants]
 
 Set the logo and colours learners see.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

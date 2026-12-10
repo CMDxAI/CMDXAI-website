@@ -12,6 +12,10 @@ tags: [contributing]
 
 Write, check and submit a page for this docs site.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::
