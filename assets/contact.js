@@ -1,6 +1,6 @@
 // "Get started" contact dialog, opened by any [data-contact] link (its mailto href is the no-JS fallback).
 // Send posts to the Worker's /contact route (worker/), which emails the team and confirms to the sender.
-// Also the "Opens January 2027" notify dialog, opened by held buttons ([data-notify]; href #subscribe-email is
+// Also the "Get early access" subscribe dialog, opened by held buttons ([data-notify]; href #subscribe-email is
 // the no-JS fallback). Its form is [data-subscribe], so subscribe.js handles the submit.
 import { ENDPOINT } from './subscribe.js';
 
@@ -31,14 +31,14 @@ function buildNote() {
     <div class="contact-body">
       <div class="contact-head">
         <div class="stack" style="gap:8px">
-          <div class="eyebrow">Get notified</div>
-          <h2 id="notify-title">CMDX opens January&nbsp;1,&nbsp;2027</h2>
+          <div class="eyebrow">Opens January&nbsp;1,&nbsp;2027</div>
+          <h2 id="notify-title">Get early access</h2>
         </div>
         ${close}
       </div>
-      <p style="margin:0;font-size:17px;line-height:1.5">Leave your email and we'll tell you the day it's out.</p>
+      <p style="margin:0;font-size:17px;line-height:1.5">Subscribe to get the code before the January&nbsp;1,&nbsp;2027 release. The first 50 organizations also get a free setup call in January.</p>
       <form class="subscribe" data-subscribe style="margin:0">
-        <div class="subscribe-row"><input name="email" type="email" required autocomplete="email" placeholder="you@company.com" aria-label="Email" autofocus><button type="submit" class="btn btn-lime btn-md">Notify me</button></div>
+        <div class="subscribe-row"><input name="email" type="email" required autocomplete="email" placeholder="you@company.com" aria-label="Email" autofocus><button type="submit" class="btn btn-lime btn-md">Subscribe</button></div>
         <input name="hp" class="subscribe-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="subscribe-status" role="status"></p>
       </form>
