@@ -1,22 +1,60 @@
 // "Get started" contact dialog, opened by any [data-contact] link (its mailto href is the no-JS fallback).
 // Send posts to the Worker's /contact route (worker/), which emails the team and confirms to the sender.
+// Also the "Opens January 2027" notify dialog, opened by held buttons ([data-notify]; href #subscribe-email is
+// the no-JS fallback). Its form is [data-subscribe], so subscribe.js handles the submit.
 import { ENDPOINT } from './subscribe.js';
 
 const TO = 'hello@cmdx.ai';
-let dlg;
+let dlg, note;
+
+function dialog(labelledby, html) {
+  const d = document.createElement('dialog');
+  d.className = 'contact';
+  d.setAttribute('aria-labelledby', labelledby);
+  d.innerHTML = html;
+  document.body.append(d);
+  // Clicks on the dialog box itself (not its content) are backdrop clicks. A click whose press
+  // started inside the content (e.g. a text selection dragged outside) also targets the dialog,
+  // so the press must start on the backdrop too.
+  let pressedBackdrop = false;
+  d.addEventListener('pointerdown', (e) => { pressedBackdrop = e.target === d; });
+  d.addEventListener('click', (e) => {
+    if ((e.target === d && pressedBackdrop) || e.target.closest('[data-close]')) d.close();
+  });
+  return d;
+}
+
+const close = '<button type="button" class="contact-x" data-close aria-label="Close">×</button>';
+
+function buildNote() {
+  note = dialog('notify-title', `
+    <div class="contact-body">
+      <div class="contact-head">
+        <div class="stack" style="gap:8px">
+          <div class="eyebrow">Get notified</div>
+          <h2 id="notify-title">CMDX opens January&nbsp;1,&nbsp;2027</h2>
+        </div>
+        ${close}
+      </div>
+      <p style="margin:0;font-size:17px;line-height:1.5">Leave your email and we'll tell you the day it's out.</p>
+      <form class="subscribe" data-subscribe style="margin:0">
+        <div class="subscribe-row"><input name="email" type="email" required autocomplete="email" placeholder="you@company.com" aria-label="Email" autofocus><button type="submit" class="btn btn-lime btn-md">Notify me</button></div>
+        <input name="hp" class="subscribe-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
+        <p class="subscribe-status" role="status"></p>
+      </form>
+      <p style="margin:0;font-size:15px;color:#7a7a7a">Want to see it now? <a href="https://demo.cmdx.ai">Try the live demo</a> or <a href="mailto:${TO}?subject=Getting%20started%20with%20CMDX" data-contact>talk to us</a>.</p>
+    </div>`);
+}
 
 function build() {
-  dlg = document.createElement('dialog');
-  dlg.className = 'contact';
-  dlg.setAttribute('aria-labelledby', 'contact-title');
-  dlg.innerHTML = `
+  dlg = dialog('contact-title', `
     <div class="contact-body">
       <div class="contact-head">
         <div class="stack" style="gap:8px">
           <div class="eyebrow">Get started</div>
           <h2 id="contact-title">Tell us about your organization</h2>
         </div>
-        <button type="button" class="contact-x" data-close aria-label="Close">×</button>
+        ${close}
       </div>
       <form>
         <div class="contact-row">
@@ -38,16 +76,7 @@ function build() {
         <p class="muted" style="font-size:15px">We've sent a confirmation to your inbox.</p>
         <div><button type="button" class="btn btn-light btn-ring" data-close style="padding:0 24px;font-size:16px">Close</button></div>
       </div>
-    </div>`;
-  document.body.append(dlg);
-  // Clicks on the dialog box itself (not its content) are backdrop clicks. A click whose press
-  // started inside the content (e.g. a text selection dragged outside) also targets the dialog,
-  // so the press must start on the backdrop too.
-  let pressedBackdrop = false;
-  dlg.addEventListener('pointerdown', (e) => { pressedBackdrop = e.target === dlg; });
-  dlg.addEventListener('click', (e) => {
-    if ((e.target === dlg && pressedBackdrop) || e.target.closest('[data-close]')) dlg.close();
-  });
+    </div>`);
   const form = dlg.querySelector('form');
   form.addEventListener('submit', async (e) => {
     e.preventDefault();
@@ -75,8 +104,17 @@ function build() {
 }
 
 document.addEventListener('click', (e) => {
+  if (e.target.closest('[data-notify]')) {
+    e.preventDefault();
+    if (!note) buildNote();
+    note.querySelector('form').reset();
+    note.querySelector('[role="status"]').textContent = '';
+    note.showModal();
+    return;
+  }
   if (!e.target.closest('[data-contact]')) return;
   e.preventDefault();
+  note?.close();
   if (!dlg) build();
   dlg.classList.remove('sent');
   dlg.querySelector('form').reset();
