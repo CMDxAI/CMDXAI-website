@@ -1,0 +1,32 @@
+# CMDX
+
+> CMDX is an open source, multi-tenant learning management system (LMS) for organizations. Organizations can self-host it, change it and extend it. Version 0.5, the first stable release with the source code and downloads, opens on January 1, 2027; the documentation and a live demo are available now.
+
+CMDX covers training management, organization management, training assignment, AI-powered content generation, assessments and evaluations, user management, blended learning, learning plans, certifications, and skills and competency management. One installation hosts many tenants, each with its own departments, members and content. It runs on the web and as an iOS and Android app. License: GPL-3.0.
+
+## Product
+
+- [Home](https://cmdx.ai/): what CMDX is and the ten platform modules
+- [Features and roadmap](https://cmdx.ai/features): five steps from install to a running program, the planned AI features, and the 2027 release roadmap
+- [Why CMDX](https://cmdx.ai/why-cmdx): how CMDX compares with a traditional LMS
+- [Download and Enterprise Services](https://cmdx.ai/download): the free open source edition (from January 1, 2027) and paid deployment and support
+- [Open source community](https://cmdx.ai/open-source): how to contribute
+- [About](https://cmdx.ai/about): why CMDX exists, its vision and mission
+- [Live demo](https://demo.cmdx.ai)
+
+## Documentation
+
+- [Documentation home](https://cmdx.ai/docs/)
+- [Quick start](https://cmdx.ai/docs/getting-started/quick-start)
+- [Concepts](https://cmdx.ai/docs/getting-started/concepts)
+- [System requirements](https://cmdx.ai/docs/administrators/install/requirements)
+- [Install with Docker Compose](https://cmdx.ai/docs/administrators/install/docker-compose)
+- [Tenants](https://cmdx.ai/docs/administrators/tenants/create-a-tenant)
+- [Single sign-on (OIDC)](https://cmdx.ai/docs/administrators/identity/sso-oidc)
+- [Developer overview](https://cmdx.ai/docs/developers/overview)
+- [API authentication](https://cmdx.ai/docs/developers/api/authentication)
+
+## Optional
+
+- [Glossary](https://cmdx.ai/docs/getting-started/glossary)
+- [Contact](mailto:hello@cmdx.ai)
