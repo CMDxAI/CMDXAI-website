@@ -12,6 +12,10 @@ tags: [operations]
 
 Fix common problems with a CMDX install.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

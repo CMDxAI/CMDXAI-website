@@ -12,6 +12,10 @@ tags: [operations]
 
 See and manage the jobs CMDX runs on a schedule.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

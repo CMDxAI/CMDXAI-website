@@ -12,6 +12,10 @@ tags: [learners]
 
 Take your courses on a phone or tablet.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

@@ -49,6 +49,12 @@ const config: Config = {
           editUrl: 'https://github.com/CMDxAI/CMDXAI-website/tree/main/docs-site/',
         },
         blog: false,
+        // Tag pages and search are thin; stub pages carry their own noindex and drop out automatically.
+        sitemap: {
+          ignorePatterns: ['/docs/search', '/docs/tags/**', '/docs/*/tags/**'],
+          changefreq: null,
+          priority: null,
+        },
         theme: {
           customCss: [
             './src/css/tokens/fonts.css',

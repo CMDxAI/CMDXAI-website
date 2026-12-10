@@ -12,6 +12,10 @@ tags: [learners]
 
 Enroll in a course and work through it.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

@@ -12,6 +12,10 @@ tags: [install]
 
 Deploy CMDX for production use.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

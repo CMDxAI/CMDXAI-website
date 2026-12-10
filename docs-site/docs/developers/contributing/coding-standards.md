@@ -12,6 +12,10 @@ tags: [contributing]
 
 Code style, tests and commit messages for CMDX contributions.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

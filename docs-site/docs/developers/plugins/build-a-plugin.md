@@ -1,5 +1,6 @@
 ---
 id: build-a-plugin
+description: Build a CMDX plugin that adds an API route and a hook handler. Generate it, install it, enable it for a tenant and call it.
 title: Build your first plugin
 sidebar_label: Build a plugin
 sidebar_position: 1

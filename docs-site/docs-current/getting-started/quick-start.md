@@ -1,5 +1,6 @@
 ---
 id: quick-start
+description: Install CMDX on your own machine with Docker Compose, create a tenant and a Super Administrator, and build your first course.
 title: Install CMDX and create a course
 sidebar_label: Quick start
 sidebar_position: 1

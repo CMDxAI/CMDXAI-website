@@ -12,6 +12,10 @@ tags: [instructors]
 
 Review and grade learner work in the gradebook.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

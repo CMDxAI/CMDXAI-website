@@ -12,6 +12,10 @@ tags: [examples]
 
 How the file learning item type is built.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

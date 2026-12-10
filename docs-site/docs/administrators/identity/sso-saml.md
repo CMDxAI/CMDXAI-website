@@ -12,6 +12,10 @@ tags: [identity]
 
 Let people sign in with a SAML identity provider.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

@@ -12,6 +12,10 @@ tags: [learning-items]
 
 Add a video, audio file or image to a course.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

@@ -1,6 +1,7 @@
 ---
 id: index
-title: CMDX documentation
+title: Documentation
+description: CMDX documentation for administrators, developers and users. Install, configure, build plugins and use the platform.
 slug: /
 ---
 

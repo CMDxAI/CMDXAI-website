@@ -12,6 +12,10 @@ tags: [instructors]
 
 Build a course and publish it to learners.
 
+<head>
+  <meta name="robots" content="noindex" />
+</head>
+
 :::note
 This page is being written.
 :::

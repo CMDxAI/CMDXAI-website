@@ -1,0 +1,5 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://cmdx.ai/sitemap.xml
+Sitemap: https://cmdx.ai/docs/sitemap.xml
