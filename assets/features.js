@@ -5,7 +5,7 @@ const STEPS = [
   { short: 'Deploy', title: 'Deploy CMDX', clip: 'deploy' },
   { short: 'Configure', title: 'Set up your organization', clip: 'org' },
   { short: 'Add users', title: 'Add users and assign roles', clip: 'users' },
-  { short: 'Create content', title: 'Create training content with AI', clip: 'ai' },
+  { short: 'Create content', title: 'Create training content', clip: 'ai' },
   { short: 'Assign and track', title: 'Assign training and track progress', clip: 'assign' }
 ];
 
