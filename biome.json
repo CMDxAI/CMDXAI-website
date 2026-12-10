@@ -51,7 +51,7 @@
   },
   "overrides": [
     {
-      "includes": ["404.html", "50x.html"],
+      "includes": ["404.html"],
       "linter": { "rules": { "a11y": { "useHtmlLang": "off" } } }
     }
   ]

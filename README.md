@@ -1,20 +1,28 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
-</div>
+# cmdx.ai website
 
-# Run and deploy your AI Studio app
+Source for [cmdx.ai](https://cmdx.ai), the website of CMDX, an open source, multi-tenant learning management system (LMS) for organizations.
 
-This contains everything you need to run your app locally.
+- Marketing pages: static HTML at the repo root (`index.html`, `features.html`, `why-cmdx.html`, `open-source.html`, `download.html`, `about.html`), built with Vite. Each page is an entry in `vite.config.ts`.
+- Documentation: Docusaurus site in `docs-site/`, served at [cmdx.ai/docs](https://cmdx.ai/docs/).
+- Static files (robots.txt, sitemap.xml, llms.txt, images): `public/`.
 
-View your app in AI Studio: https://ai.studio/apps/drive/1_UX7nyuVMvdImAQKQbZWGrG99H8Cymrj
+## Run locally
 
-## Run Locally
+Requires Node.js 20.
 
-**Prerequisites:**  Node.js
+```sh
+npm ci
+npm run dev      # http://localhost:3000
+npm run check    # Biome lint and format check
+npm run build    # output in dist/
+```
 
+Docs:
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+```sh
+cd docs-site && npm ci && npm run build
+```
+
+## Deploy
+
+Pull requests go into `dev`, which deploys to devsite.cmdx.ai. Merging `dev` into `main` deploys cmdx.ai.

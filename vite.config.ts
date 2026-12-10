@@ -1,32 +1,25 @@
 import path from 'node:path';
 import react from '@vitejs/plugin-react';
-import { defineConfig, loadEnv } from 'vite';
+import { defineConfig } from 'vite';
 
-export default defineConfig(({ mode }) => {
-  const env = loadEnv(mode, '.', '');
-  return {
-    base: './',
-    server: {
-      port: 3000,
-      host: '0.0.0.0',
+export default defineConfig({
+  base: './',
+  server: {
+    port: 3000,
+    host: '0.0.0.0',
+  },
+  plugins: [react()],
+  build: {
+    rollupOptions: {
+      // Static multi-page site: every page is its own entry.
+      input: ['index', 'features', 'open-source', 'why-cmdx', 'download', 'about'].map((p) =>
+        path.resolve(__dirname, `${p}.html`),
+      ),
     },
-    plugins: [react()],
-    build: {
-      rollupOptions: {
-        // Static multi-page site: every page is its own entry.
-        input: ['index', 'features', 'open-source', 'why-cmdx', 'download', 'about'].map((p) =>
-          path.resolve(__dirname, `${p}.html`),
-        ),
-      },
+  },
+  resolve: {
+    alias: {
+      '@': path.resolve(__dirname, '.'),
     },
-    define: {
-      'process.env.API_KEY': JSON.stringify(env.GEMINI_API_KEY),
-      'process.env.GEMINI_API_KEY': JSON.stringify(env.GEMINI_API_KEY),
-    },
-    resolve: {
-      alias: {
-        '@': path.resolve(__dirname, '.'),
-      },
-    },
-  };
+  },
 });
