@@ -42,7 +42,7 @@ function buildNote() {
         <input name="hp" class="subscribe-hp" tabindex="-1" autocomplete="off" aria-hidden="true">
         <p class="subscribe-status" role="status"></p>
       </form>
-      <p style="margin:0;font-size:15px;color:#7a7a7a">Want to see it now? <a href="https://demo.cmdx.ai">Try the live demo</a> or <a href="mailto:${TO}?subject=Getting%20started%20with%20CMDX" data-contact>talk to us</a>.</p>
+      <p style="margin:0;font-size:15px;color:#7a7a7a">Want to see it now? <a href="https://demo.cmdx.ai" target="_blank" rel="noopener">Try the live demo</a> or <a href="mailto:${TO}?subject=Getting%20started%20with%20CMDX" data-contact>talk to us</a>.</p>
     </div>`);
 }
 
