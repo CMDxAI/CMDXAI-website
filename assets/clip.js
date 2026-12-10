@@ -1,6 +1,6 @@
 // Click-through product clips: frames are 1180×1022 captures of the admin app.
 // target = cursor click point as 0–1 coords in the 4:3 box; null = cut without a click.
-const s = (src, caption, x, y) => ({ src: 'assets/clips/' + src + '.png', caption, target: x == null ? null : { x, y } });
+const s = (src, caption, x, y) => ({ src: 'assets/clips/' + src + '.webp', caption, target: x == null ? null : { x, y } });
 
 export const CLIPS = {
   training: { title: 'Training Management', steps: [s('v3/training-1', 'Open Training Sessions', 0.1297, 0.4802), s('v3/training-2', 'Review a training’s overview', 0.1364, 0.1571), s('v3/training-3', 'Check scheduled sessions', 0.378, 0.0927), s('v3/training-4', 'Track attendance', 0.4644, 0.0927), s('v3/training-5', 'Set completion criteria')] },
