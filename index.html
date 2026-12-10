@@ -36,8 +36,17 @@
       "@id": "https://cmdx.ai/#organization",
       "name": "CMDX",
       "url": "https://cmdx.ai/",
-      "logo": "https://cmdx.ai/logo.png",
+      "description": "CMDX builds an open source, multi-tenant learning management system for organizations.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cmdx.ai/logo.png"
+      },
       "email": "hello@cmdx.ai",
+      "contactPoint": {
+        "@type": "ContactPoint",
+        "contactType": "sales",
+        "email": "hello@cmdx.ai"
+      },
       "sameAs": [
         "https://github.com/CMDxAI"
       ]
@@ -57,12 +66,49 @@
       "@id": "https://cmdx.ai/#software",
       "name": "CMDX",
       "url": "https://cmdx.ai/",
-      "description": "CMDX is a learning management system (LMS) for organizations.",
+      "description": "CMDX is an open source, multi-tenant learning management system (LMS) for organizations.",
       "applicationCategory": "EducationalApplication",
-      "downloadUrl": "https://cmdx.ai/download",
+      "applicationSubCategory": "Learning management system",
+      "operatingSystem": "Web, iOS, Android",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01"
+      },
+      "featureList": [
+        "Training Management",
+        "Organization Management",
+        "Training Assignment",
+        "AI-Powered Content Generation",
+        "Assessments & Evaluations",
+        "User Management",
+        "Blended Learning",
+        "Learning Plans",
+        "Certifications",
+        "Skills & Competency Management"
+      ],
+      "screenshot": "https://cmdx.ai/og-image.jpg",
       "publisher": {
         "@id": "https://cmdx.ai/#organization"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cmdx.ai/#webpage",
+      "url": "https://cmdx.ai/",
+      "name": "CMDX: Open Source LMS for Organizations",
+      "description": "CMDX is an open source, multi-tenant LMS for organizations. Version 0.5 opens on January 1, 2027; the live demo is open now.",
+      "isPartOf": {
+        "@id": "https://cmdx.ai/#website"
+      },
+      "about": {
+        "@id": "https://cmdx.ai/#software"
+      },
+      "inLanguage": "en",
+      "dateModified": "2026-12-10"
     }
   ]
 }
