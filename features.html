@@ -15,19 +15,151 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Features and Roadmap | CMDX LMS</title>
-<meta name="description" content="Five steps from install to a running training program, the AI built into CMDX, and the product roadmap.">
+<meta name="description" content="Five steps from install to a running training program, the planned AI features, and the CMDX roadmap: three releases from January to June 2027.">
 <link rel="preload" as="image" href="/assets/clips/v2/deploy-1.webp" fetchpriority="high">
 <link rel="canonical" href="https://cmdx.ai/features">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CMDX">
 <meta property="og:url" content="https://cmdx.ai/features">
 <meta property="og:title" content="Features and Roadmap | CMDX LMS">
-<meta property="og:description" content="Five steps from install to a running training program, the AI built into CMDX, and the product roadmap.">
+<meta property="og:description" content="Five steps from install to a running training program, the planned AI features, and the CMDX roadmap: three releases from January to June 2027.">
 <meta property="og:image" content="https://cmdx.ai/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
 <meta property="og:image:alt" content="CMDX learner dashboard">
 <meta name="twitter:card" content="summary_large_image">
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "CollectionPage",
+      "@id": "https://cmdx.ai/features#webpage",
+      "url": "https://cmdx.ai/features",
+      "name": "Features and Roadmap | CMDX LMS",
+      "description": "Five steps from install to a running training program, the planned AI features, and the CMDX roadmap: three releases from January to June 2027.",
+      "isPartOf": {
+        "@id": "https://cmdx.ai/#website"
+      },
+      "about": {
+        "@id": "https://cmdx.ai/#software"
+      },
+      "inLanguage": "en",
+      "dateModified": "2026-12-10",
+      "breadcrumb": {
+        "@id": "https://cmdx.ai/features#breadcrumb"
+      }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://cmdx.ai/features#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://cmdx.ai/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Features",
+          "item": "https://cmdx.ai/features"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "CMDX platform modules",
+      "numberOfItems": 10,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Training Management"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Organization Management"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Training Assignment"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "AI-Powered Content Generation (planned)"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Assessments & Evaluations"
+        },
+        {
+          "@type": "ListItem",
+          "position": 6,
+          "name": "User Management"
+        },
+        {
+          "@type": "ListItem",
+          "position": 7,
+          "name": "Blended Learning"
+        },
+        {
+          "@type": "ListItem",
+          "position": 8,
+          "name": "Learning Plans"
+        },
+        {
+          "@type": "ListItem",
+          "position": 9,
+          "name": "Certifications"
+        },
+        {
+          "@type": "ListItem",
+          "position": 10,
+          "name": "Skills & Competency Management"
+        }
+      ]
+    },
+    {
+      "@type": "ItemList",
+      "name": "Five steps from install to a running program",
+      "numberOfItems": 5,
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Deploy CMDX"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Set up your organization"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Add users and assign roles"
+        },
+        {
+          "@type": "ListItem",
+          "position": 4,
+          "name": "Create training content"
+        },
+        {
+          "@type": "ListItem",
+          "position": 5,
+          "name": "Assign training and track progress"
+        }
+      ]
+    }
+  ]
+}
+</script>
 <link rel="icon" href="assets/wordmark.svg" type="image/svg+xml">
 <link rel="stylesheet" href="assets/site.css">
 <style>
@@ -46,8 +178,8 @@
 .ai-card p{margin:0;font-size:14px;line-height:1.5;color:#3d3d3d;text-wrap:pretty}
 
 .timeline-scroll{overflow-x:auto;margin:0 -24px;padding:6px 24px 8px}
-.timeline{position:relative;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));gap:12px;min-width:760px}
-.timeline::before{content:"";position:absolute;top:19px;left:20px;right:calc((100% - 48px) / 5 - 20px);height:2px;background:linear-gradient(90deg,#6840a6 0%,#cdbaed 22%,#cdbaed 100%);pointer-events:none}
+.timeline{position:relative;margin:0;padding:0;list-style:none;display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;min-width:560px}
+.timeline::before{content:"";position:absolute;top:19px;left:20px;right:calc((100% - 24px) / 3 - 20px);height:2px;background:linear-gradient(90deg,#6840a6 0%,#cdbaed 22%,#cdbaed 100%);pointer-events:none}
 .timeline li{display:flex;flex-direction:column;gap:20px;min-width:0}
 .timeline .dot{position:relative;z-index:1;display:inline-flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:9999px;background:#fff;color:#6840a6;font-size:14px;font-weight:500;box-shadow:inset 0 0 0 1px #cdbaed,0 0 0 6px #f8f7f9}
 .timeline .first .dot{background:#6840a6;color:#fff;box-shadow:0 0 0 6px #f3ecfe}
@@ -80,7 +212,7 @@
     <div class="stack" style="gap:14px">
       <div class="eyebrow">Get started in five simple steps</div>
       <h1 class="h1-md">Five steps from install to a <span class="hl">running program</span></h1>
-      <p class="lead">Deploy, set up your organization, add people, create content, then assign and track.</p>
+      <p class="lead">CMDX is an open source, multi-tenant learning management system (LMS) for organizations. Deploy it, set up your organization, add people, create content, then assign and track.</p>
     </div>
     <div class="steps-card">
       <div id="step-tabs" class="step-tabs" role="tablist" aria-label="Steps"></div>
@@ -102,8 +234,8 @@
   <div class="wrap sec stack" style="gap:clamp(32px,4vw,48px)">
     <div class="stack" style="gap:14px">
       <div class="eyebrow">AI-powered learning</div>
-      <h2 class="h2-sm"><span class="hl">AI</span> built into the <span class="hl">platform</span></h2>
-      <p class="lead">Connect the AI provider you choose to take admin off trainers and give learners help in context.</p>
+      <h2 class="h2-sm"><span class="hl">AI</span> on the <span class="hl">roadmap</span></h2>
+      <p class="lead">Planned features connect the AI provider you choose, to take admin off trainers and give learners help in context.</p>
     </div>
     <div class="ai-grid">
       <div class="ai-card">
@@ -140,21 +272,19 @@
     <div class="stack" style="gap:16px">
       <div class="eyebrow">Product roadmap</div>
       <h2 class="h2">Roadmap</h2>
-      <h3 class="h3-sub">Five releases from January to June 2027</h3>
+      <h3 class="h3-sub">Three releases from January to June 2027</h3>
     </div>
     <div class="timeline-scroll">
       <ol class="timeline">
         <li class="first"><span class="dot">01</span><div class="stack" style="gap:4px"><div class="date">January 1, 2027</div><div class="kind">First release</div></div><div class="box"><b>CMDX Learning</b><span>Core learning and training management</span></div></li>
-        <li><span class="dot">02</span><div class="stack" style="gap:4px"><div class="date">February 15, 2027</div><div class="kind">Target</div></div><div class="box"><b>Enterprise Training</b><span>Instructor-led training, hybrid training, SCORM</span></div></li>
-        <li><span class="dot">03</span><div class="stack" style="gap:4px"><div class="date">April 1, 2027</div><div class="kind">Target</div></div><div class="box"><b>Skills &amp; Competencies</b><span>Skills framework, competency mapping, skill gap analysis</span></div></li>
-        <li><span class="dot">04</span><div class="stack" style="gap:4px"><div class="date">May 16, 2027</div><div class="kind">Target</div></div><div class="box"><b>Learning Plans</b><span>Structured learning paths and development programs</span></div></li>
-        <li><span class="dot">05</span><div class="stack" style="gap:4px"><div class="date">June 30, 2027</div><div class="kind">Target</div></div><div class="box"><b>Performance Management</b><span>Goals, performance reviews and feedback linked to learning</span></div></li>
+        <li><span class="dot">02</span><div class="stack" style="gap:4px"><div class="date">February 15, 2027</div><div class="kind">Target</div></div><div class="box"><b>Enterprise Training &amp; Skills</b><span>Instructor-led and hybrid training, SCORM, certifications, skills and competency mapping, learning plans</span></div></li>
+        <li><span class="dot">03</span><div class="stack" style="gap:4px"><div class="date">June 30, 2027</div><div class="kind">Target</div></div><div class="box"><b>Performance Management</b><span>Goals, performance reviews and feedback linked to learning</span></div></li>
       </ol>
     </div>
     <div class="shaped">
       <div class="stack" style="gap:12px">
         <h3 style="margin:0;font-size:clamp(24px,2.6vw,32px);font-weight:500;line-height:1.1;letter-spacing:-.02em">Shaped by the <span style="color:#cdbaed">people who use it</span></h3>
-        <p style="margin:0;font-size:17px;line-height:1.55;text-wrap:pretty">Priorities come from organizations running CMDX and from contributors on GitHub. Open an issue to argue for something.</p>
+        <p style="margin:0;font-size:17px;line-height:1.55;text-wrap:pretty">From January 2027, priorities come from organizations running CMDX and from contributors on GitHub, where you can open an issue to argue for something.</p>
         <div style="display:flex;flex-wrap:wrap;gap:8px;margin-top:6px" data-soon-group>
           <a class="btn btn-md btn-lime" aria-disabled="true" data-soon>Open an issue</a>
           <a class="btn btn-md btn-light" aria-disabled="true" data-soon>Join the discussion</a>
@@ -170,7 +300,7 @@
       <div class="stack" style="gap:14px;max-width:420px">
         <img src="assets/wordmark.svg" alt="CMDX" width="132" height="32" style="display:block">
         <p style="margin:0;font-size:20px;line-height:1.25;font-weight:500;letter-spacing:-.01em"><span class="hl">Open source</span> learning, run on your terms.</p>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#d9cff0">An open source LMS for organizations, with AI built in.</p>
+        <p style="margin:0;font-size:15px;line-height:1.55;color:#d9cff0">An open source, multi-tenant LMS for organizations.</p>
         <form class="subscribe" data-subscribe>
           <label for="subscribe-email" class="head">Get product updates</label>
           <div class="subscribe-row"><input id="subscribe-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"><button type="submit" class="btn btn-lime btn-md">Subscribe</button></div>

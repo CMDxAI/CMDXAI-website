@@ -2,6 +2,7 @@
 id: overview
 title: Administrator overview
 sidebar_label: Overview
+description: Find out how to install and upgrade CMDX, configure tenants, SSO, roles and feature flags, and keep an install running as an administrator.
 sidebar_position: 1
 doc_type: explanation
 audience: administrators

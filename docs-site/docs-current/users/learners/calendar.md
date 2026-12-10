@@ -2,6 +2,7 @@
 id: calendar
 title: Use your calendar
 sidebar_label: Calendar
+description: See your live sessions, deadlines and announcements in one place, answer invitations, and subscribe from Google Calendar, Outlook or Apple Calendar.
 sidebar_position: 5
 doc_type: how-to
 audience: users

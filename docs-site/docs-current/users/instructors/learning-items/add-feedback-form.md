@@ -2,6 +2,7 @@
 id: add-feedback-form
 title: Add a feedback form
 sidebar_label: Add a feedback form
+description: Add a feedback form to a course section with rating, multiple choice and open text questions, then publish it and see learners' responses and results.
 sidebar_position: 6
 doc_type: how-to
 audience: users

@@ -2,6 +2,7 @@
 id: errors
 title: Errors
 sidebar_label: Errors
+description: Handle errors from the CMDX API by reading its status codes, the five shapes of error bodies, and headers such as Retry-After.
 sidebar_position: 3
 doc_type: reference
 audience: developers

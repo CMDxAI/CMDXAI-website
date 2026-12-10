@@ -2,6 +2,7 @@
 id: feature-flags
 title: Turn feature flags on or off
 sidebar_label: Feature flags
+description: Turn CMDX features on or off with feature flags, one of the settings that tenant and system administrators configure for an install.
 sidebar_position: 1
 doc_type: how-to
 audience: administrators

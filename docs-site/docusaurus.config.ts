@@ -153,7 +153,7 @@ const config: Config = {
           items: [
             {
               // html items skip baseUrl handling, so the path is built here.
-              html: `<a class="footer-brand" href="https://cmdx.ai/"><img src="${baseUrl}img/wordmark.svg" alt="CMDX" width="132" height="32"></a><p class="footer-tagline">Open source learning, <span class="footer-hl">run on your terms.</span></p><p class="footer-sub">An open source LMS for organizations, with AI built in.</p>`,
+              html: `<a class="footer-brand" href="https://cmdx.ai/"><img src="${baseUrl}img/wordmark.svg" alt="CMDX" width="132" height="32"></a><p class="footer-tagline">Open source learning, <span class="footer-hl">run on your terms.</span></p><p class="footer-sub">An open source, multi-tenant LMS for organizations.</p>`,
             },
           ],
         },

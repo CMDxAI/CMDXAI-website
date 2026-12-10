@@ -2,6 +2,7 @@
 id: layers
 title: Architecture layers
 sidebar_label: Layers
+description: Understand the layers in CMDX, from routes, services and repositories in the backend to screens, hooks and data files in the app.
 sidebar_position: 1
 doc_type: explanation
 audience: developers

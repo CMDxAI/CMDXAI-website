@@ -2,6 +2,7 @@
 id: add-url
 title: Add a link to an external resource
 sidebar_label: Add a link
+description: Add a link to an external web page, such as an article or guide, to a course so learners can open it from the course and get credit for visiting it.
 sidebar_position: 8
 doc_type: how-to
 audience: users

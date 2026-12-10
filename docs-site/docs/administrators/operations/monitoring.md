@@ -2,6 +2,7 @@
 id: monitoring
 title: Monitor CMDX
 sidebar_label: Monitoring
+description: Monitor a running CMDX install by checking its health, metrics and traces, as part of the work administrators do to keep it running.
 sidebar_position: 1
 doc_type: how-to
 audience: administrators

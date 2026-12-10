@@ -2,6 +2,7 @@
 id: multi-tenancy
 title: Multi-tenancy
 sidebar_label: Multi-tenancy
+description: Understand how CMDX stores many tenants in one database schema, finds the tenant for each request, and what tenant-aware code must do.
 sidebar_position: 2
 doc_type: explanation
 audience: developers

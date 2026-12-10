@@ -2,6 +2,7 @@
 id: config-service
 title: Configuration
 sidebar_label: Configuration
+description: Declare and read CMDX config keys, and understand their scopes, resolution order, stored entries, audit trail and /api/v1/config endpoints.
 sidebar_position: 5
 doc_type: reference
 audience: developers

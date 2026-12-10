@@ -2,6 +2,7 @@
 id: concepts
 title: How CMDX organizes learning
 sidebar_label: Concepts
+description: "Understand how CMDX organizes learning in four layers: tenants, the catalog of learning items, course structure with placements, and a learner's path."
 sidebar_position: 2
 doc_type: explanation
 audience: all

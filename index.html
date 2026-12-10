@@ -15,13 +15,13 @@
 </script>
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>CMDX: Open Source LMS for Organizations</title>
-<meta name="description" content="CMDX is an open source LMS for organizations, with AI course generation and learner insights built in.">
+<meta name="description" content="CMDX is an open source, multi-tenant LMS for organizations. Version 0.5 opens on January 1, 2027; the live demo is open now.">
 <link rel="canonical" href="https://cmdx.ai/">
 <meta property="og:type" content="website">
 <meta property="og:site_name" content="CMDX">
 <meta property="og:url" content="https://cmdx.ai/">
 <meta property="og:title" content="CMDX: Open Source LMS for Organizations">
-<meta property="og:description" content="CMDX is an open source LMS for organizations, with AI course generation and learner insights built in.">
+<meta property="og:description" content="CMDX is an open source, multi-tenant LMS for organizations. Version 0.5 opens on January 1, 2027; the live demo is open now.">
 <meta property="og:image" content="https://cmdx.ai/og-image.jpg">
 <meta property="og:image:width" content="1200">
 <meta property="og:image:height" content="630">
@@ -36,7 +36,11 @@
       "@id": "https://cmdx.ai/#organization",
       "name": "CMDX",
       "url": "https://cmdx.ai/",
-      "logo": "https://cmdx.ai/logo.png",
+      "description": "CMDX builds an open source, multi-tenant learning management system for organizations.",
+      "logo": {
+        "@type": "ImageObject",
+        "url": "https://cmdx.ai/logo.png"
+      },
       "email": "hello@cmdx.ai",
       "sameAs": [
         "https://github.com/CMDxAI"
@@ -57,12 +61,48 @@
       "@id": "https://cmdx.ai/#software",
       "name": "CMDX",
       "url": "https://cmdx.ai/",
-      "description": "CMDX is a learning management system (LMS) for organizations.",
+      "description": "CMDX is an open source, multi-tenant learning management system (LMS) for organizations.",
       "applicationCategory": "EducationalApplication",
-      "downloadUrl": "https://cmdx.ai/download",
+      "applicationSubCategory": "Learning management system",
+      "operatingSystem": "Web, iOS, Android",
+      "license": "https://www.gnu.org/licenses/gpl-3.0.html",
+      "isAccessibleForFree": true,
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD",
+        "availabilityStarts": "2027-01-01"
+      },
+      "featureList": [
+        "Training Management",
+        "Organization Management",
+        "Training Assignment",
+        "Assessments & Evaluations",
+        "User Management",
+        "Blended Learning",
+        "Learning Plans",
+        "Certifications",
+        "Skills & Competency Management"
+      ],
+      "screenshot": "https://cmdx.ai/og-image.jpg",
       "publisher": {
         "@id": "https://cmdx.ai/#organization"
       }
+    },
+    {
+      "@type": "WebPage",
+      "@id": "https://cmdx.ai/#webpage",
+      "url": "https://cmdx.ai/",
+      "name": "CMDX: Open Source LMS for Organizations",
+      "description": "CMDX is an open source, multi-tenant LMS for organizations. Version 0.5 opens on January 1, 2027; the live demo is open now.",
+      "isPartOf": {
+        "@id": "https://cmdx.ai/#website"
+      },
+      "about": {
+        "@id": "https://cmdx.ai/#software"
+      },
+      "inLanguage": "en",
+      "dateModified": "2026-12-10"
     }
   ]
 }
@@ -100,11 +140,12 @@
 .feature-tab{display:flex;align-items:center;gap:16px;min-height:48px;padding:10px 16px;border:0;border-radius:8px;cursor:pointer;text-align:left;font-size:16px;font-weight:500;background:transparent;color:#181818}
 .feature-tab:hover,.feature-tab[aria-selected="true"]{background:#f3ecfe;color:#6840a6}
 .feature-tab-n{font-size:13px;letter-spacing:.08em;width:22px;color:#7a7a7a}
+.feature-panel[hidden]{display:none}
 .feature-panel{flex:999 1 520px;min-width:0;background:#f8f7f9;border-radius:16px;overflow:hidden;display:flex;flex-direction:column;gap:28px;padding:clamp(24px,4vw,40px)}
 .feature-panel h3{margin:0;font-size:clamp(20px,2.2vw,26px);font-weight:500;line-height:1.15;letter-spacing:-.02em;color:#6840a6;text-wrap:balance}
 .feature-desc{display:flex;flex-direction:column;gap:16px}
 .feature-desc p{margin:0;font-size:17px;line-height:1.55;text-wrap:pretty}
-.feature-caps{display:flex;flex-wrap:wrap;gap:8px;margin-top:20px}
+.feature-caps{display:flex;flex-wrap:wrap;gap:8px;margin:20px 0 0;padding:0;list-style:none}
 .explore-h2{text-wrap:nowrap}
 .cap{padding:9px 14px;border-radius:9999px;background:#fff;font-size:15px;line-height:1.3}
 
@@ -167,8 +208,8 @@
       </h1>
       <ol class="points">
         <li><span class="num">01</span><span><span style="font-weight:500">No vendor lock-in</span><span class="dot"> · </span><span class="sub"><span class="hl">Open source</span>, on your own infrastructure.</span></span></li>
-        <li><span class="num">02</span><span><span style="font-weight:500">AI inside</span><span class="dot"> · </span><span class="sub">Course generation and learner insights, built in.</span></span></li>
-        <li><span class="num">03</span><span><span style="font-weight:500">Exclusive features</span><span class="dot"> · </span><span class="sub">Blended learning, skills mapping and certifications.</span></span></li>
+        <li><span class="num">02</span><span><span style="font-weight:500">AI on the roadmap</span><span class="dot"> · </span><span class="sub">Course generation and learner insights, planned.</span></span></li>
+        <li><span class="num">03</span><span><span style="font-weight:500">Built in, not bolted on</span><span class="dot"> · </span><span class="sub">Blended learning, skills mapping and certifications, from February 15, 2027.</span></span></li>
       </ol>
       <div style="display:flex;gap:10px;flex-wrap:wrap">
         <a class="btn btn-lg btn-lime" aria-disabled="true" data-soon>Download free</a>
@@ -187,16 +228,90 @@
     <div class="stack" style="gap:16px">
       <div class="eyebrow">Explore the platform</div>
       <h2 id="explore-h2" class="explore-h2" style="margin:0;font-size:clamp(28px,3.4vw,44px);font-weight:500;line-height:1.02;letter-spacing:-.025em">Everything you need to run learning across an organization</h2>
-      <p class="lead">Ten modules cover course delivery, people and roles, assessment and skills. Pick one to see what it does and how it looks.</p>
+      <p class="lead">CMDX is an open source, multi-tenant learning management system (LMS) for organizations. Ten modules cover course delivery, people and roles, assessment and skills. Pick one to see what it does and how it looks.</p>
     </div>
     <div class="explore-body">
-      <div id="feature-tabs" class="feature-tabs" role="tablist" aria-orientation="vertical" aria-label="Platform modules"></div>
-      <div id="feature-panel" class="feature-panel" role="tabpanel">
-        <h3 id="feature-tag">Create, deliver and manage training programs</h3>
+      <div id="feature-tabs" class="feature-tabs" role="tablist" aria-orientation="vertical" aria-label="Platform modules">
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-0" aria-controls="feature-panel-0"><span class="feature-tab-n">01</span><span>Training Management</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-1" aria-controls="feature-panel-1"><span class="feature-tab-n">02</span><span>Organization Management</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-2" aria-controls="feature-panel-2"><span class="feature-tab-n">03</span><span>Training Assignment</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-3" aria-controls="feature-panel-3"><span class="feature-tab-n">04</span><span>AI-Powered Content Generation</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-4" aria-controls="feature-panel-4"><span class="feature-tab-n">05</span><span>Assessments &amp; Evaluations</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-5" aria-controls="feature-panel-5"><span class="feature-tab-n">06</span><span>User Management</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-6" aria-controls="feature-panel-6"><span class="feature-tab-n">07</span><span>Blended Learning</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-7" aria-controls="feature-panel-7"><span class="feature-tab-n">08</span><span>Learning Plans</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-8" aria-controls="feature-panel-8"><span class="feature-tab-n">09</span><span>Certifications</span></button>
+        <button type="button" class="feature-tab" role="tab" id="feature-tab-9" aria-controls="feature-panel-9"><span class="feature-tab-n">10</span><span>Skills &amp; Competency Management</span></button>
+      </div>
+      <div id="feature-panel-0" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-0" data-clip="training">
+        <h3>Create, deliver and manage training programs</h3>
         <div id="feature-clip"></div>
         <div>
-          <div id="feature-desc" class="feature-desc"></div>
-          <div id="feature-caps" class="feature-caps"></div>
+          <div class="feature-desc"><p>Run your whole training program from one place.</p><p>Create programs, manage courses, assign instructors and schedule sessions, then watch delivery as it happens across departments and teams.</p></div>
+          <ul class="feature-caps"><li class="cap">Course and training program management</li><li class="cap">Training schedules and assignments</li><li class="cap">Training progress monitoring</li><li class="cap">Completion tracking and reporting</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-1" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-1" data-clip="org" hidden>
+        <h3>Your organization, your structure</h3>
+        <div>
+          <div class="feature-desc"><p>Mirror your org chart inside the platform.</p><p>Group employees into departments, teams and business units with reporting lines. Learning is administered centrally, but each department can run its own training.</p></div>
+          <ul class="feature-caps"><li class="cap">Organization and department configuration</li><li class="cap">Team and business unit management</li><li class="cap">Role-based organizational structures</li><li class="cap">Department-specific learning administration</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-2" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-2" data-clip="assign" hidden>
+        <h3>The right training for the right people</h3>
+        <div>
+          <div class="feature-desc"><p>Assign training without spreadsheets.</p><p>Allocate courses by role, department, designation or an individual development plan, so each person sees training that applies to their job.</p></div>
+          <ul class="feature-caps"><li class="cap">Individual and group training assignments</li><li class="cap">Role-based training allocation</li><li class="cap">Training enrollment management</li><li class="cap">Assignment and completion tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-3" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-3" data-clip="ai" hidden>
+        <h3>Draft courses and assessments faster</h3>
+        <div>
+          <div class="feature-desc"><p>Planned: let AI do the first draft.</p><p>Trainers will get help producing course outlines, learning materials and quiz questions, then edit and approve before anything reaches a learner.</p></div>
+          <ul class="feature-caps"><li class="cap">AI-assisted course content generation</li><li class="cap">Learning material development</li><li class="cap">Assessment question generation</li><li class="cap">Content refinement and enhancement</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-4" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-4" data-clip="assess" hidden>
+        <h3>Measure what learners actually know</h3>
+        <div>
+          <div class="feature-desc"><p>Check understanding with quizzes and structured evaluations.</p><p>Track scores, see where learners struggle and spot topics that need more training.</p></div>
+          <ul class="feature-caps"><li class="cap">Online quizzes and assessments</li><li class="cap">Learner performance evaluation</li><li class="cap">Assessment results and reporting</li><li class="cap">Training completion validation</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-5" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-5" data-clip="users" hidden>
+        <h3>Every learner in one place</h3>
+        <div>
+          <div class="feature-desc"><p>Keep user administration simple.</p><p>Manage employees, trainers, managers and administrators with the right permissions, and keep each learner record and training history in one place.</p></div>
+          <ul class="feature-caps"><li class="cap">User creation and bulk uploads</li><li class="cap">Role and permission management</li><li class="cap">Learner profiles</li><li class="cap">Training history and activity tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-6" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-6" data-clip="blended" hidden>
+        <h3>Classroom and online, together</h3>
+        <div>
+          <div class="feature-desc"><p>From February 15, 2027: mix instructor-led sessions with self-paced content.</p><p>Classroom training, virtual sessions and online courses sit in one schedule and one record.</p></div>
+          <ul class="feature-caps"><li class="cap">Instructor-led training</li><li class="cap">Online self-paced courses</li><li class="cap">Hybrid training programs</li><li class="cap">Integrated training schedules</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-7" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-7" data-clip="plans" hidden>
+        <h3>Turn courses into a development path</h3>
+        <div>
+          <div class="feature-desc"><p>From February 15, 2027: sequence courses into a plan that matches a role or a goal.</p><p>Learners move through the plan step by step and can see what comes next.</p></div>
+          <ul class="feature-caps"><li class="cap">Structured learning paths</li><li class="cap">Role-based learning plans</li><li class="cap">Progressive training programs</li><li class="cap">Learning milestone tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-8" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-8" data-clip="certs" hidden>
+        <h3>Recognize completed learning</h3>
+        <div>
+          <div class="feature-desc"><p>From February 15, 2027: issue certificates when learners meet the requirements.</p><p>Define what each certification needs, track who holds it and keep the records current.</p></div>
+          <ul class="feature-caps"><li class="cap">Course completion certificates</li><li class="cap">Certification management</li><li class="cap">Employee certification records</li><li class="cap">Certification status tracking</li></ul>
+        </div>
+      </div>
+      <div id="feature-panel-9" class="feature-panel" role="tabpanel" aria-labelledby="feature-tab-9" data-clip="skills" hidden>
+        <h3>Build a skills-driven workforce</h3>
+        <div>
+          <div class="feature-desc"><p>From February 15, 2027: go beyond completion counts.</p><p>Define competencies, map skills to roles, find gaps and point people to the training that closes them.</p></div>
+          <ul class="feature-caps"><li class="cap">Skills and competency frameworks</li><li class="cap">Role-to-skill mapping</li><li class="cap">Skill gap identification</li><li class="cap">Skills-based training recommendations</li></ul>
         </div>
       </div>
     </div>
@@ -219,7 +334,7 @@
     <div class="oss-card">
       <div class="stack" style="gap:10px">
         <h3 style="margin:0;font-size:clamp(22px,2.4vw,28px);font-weight:500;line-height:1.1;letter-spacing:-.02em">Developed in the open</h3>
-        <p style="margin:0;font-size:17px;line-height:1.55;text-wrap:pretty">Developers, trainers and organizations improve CMDX together on GitHub. Issues, discussions and pull requests are public.</p>
+        <p style="margin:0;font-size:17px;line-height:1.55;text-wrap:pretty">From January 1, 2027, developers, trainers and organizations improve CMDX together on GitHub, with public issues, discussions and pull requests.</p>
       </div>
       <div class="stack" style="gap:8px;justify-self:end;width:min(100%,320px)" data-soon-group>
         <a class="btn btn-lime" aria-disabled="true" data-soon>Download the open source edition</a>
@@ -269,13 +384,13 @@
       </div>
       <div class="launch-body">
         <div class="stack" style="gap:16px">
-          <div class="eyebrow">Get started today</div>
-          <h2 id="start-h2" style="margin:0;font-size:clamp(32px,4.2vw,60px);font-weight:500;line-height:1.0;letter-spacing:-.03em;text-wrap:balance">Start running your own learning platform <span style="color:#cdbaed">today.</span></h2>
-          <p style="margin:0;font-size:clamp(20px,2vw,24px);line-height:1.2;font-weight:500"><span style="color:#cdbaed">Open source</span>, built for organizations, with AI included.</p>
+          <div class="eyebrow">Get started</div>
+          <h2 id="start-h2" style="margin:0;font-size:clamp(32px,4.2vw,60px);font-weight:500;line-height:1.0;letter-spacing:-.03em;text-wrap:balance">Run your own learning platform from <span style="color:#cdbaed">January 2027.</span></h2>
+          <p style="margin:0;font-size:clamp(20px,2vw,24px);line-height:1.2;font-weight:500"><span style="color:#cdbaed">Open source</span> and built for organizations.</p>
         </div>
         <div class="stack" style="gap:10px;font-size:18px;line-height:1.55;text-wrap:pretty">
-          <p style="margin:0">Clone the repository, run the installer and you have a working LMS in minutes.</p>
-          <p style="margin:0;font-weight:500">Everything you need to get started is in the repository and the docs.</p>
+          <p style="margin:0">From January 1, 2027, clone the repository, run the installer and you have a working LMS in minutes.</p>
+          <p style="margin:0;font-weight:500">Until then, try CMDX in the live demo.</p>
         </div>
         <div style="display:flex;flex-wrap:wrap;gap:8px">
           <a class="btn btn-lime" aria-disabled="true" data-soon>Download free</a>
@@ -294,7 +409,7 @@
       <div class="stack" style="gap:14px;max-width:420px">
         <img src="assets/wordmark.svg" alt="CMDX" width="132" height="32" style="display:block">
         <p style="margin:0;font-size:20px;line-height:1.25;font-weight:500;letter-spacing:-.01em"><span class="hl">Open source</span> learning, run on your terms.</p>
-        <p style="margin:0;font-size:15px;line-height:1.55;color:#d9cff0">An open source LMS for organizations, with AI built in.</p>
+        <p style="margin:0;font-size:15px;line-height:1.55;color:#d9cff0">An open source, multi-tenant LMS for organizations.</p>
         <form class="subscribe" data-subscribe>
           <label for="subscribe-email" class="head">Get product updates</label>
           <div class="subscribe-row"><input id="subscribe-email" name="email" type="email" required autocomplete="email" placeholder="you@company.com"><button type="submit" class="btn btn-lime btn-md">Subscribe</button></div>

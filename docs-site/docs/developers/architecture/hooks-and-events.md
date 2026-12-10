@@ -2,6 +2,7 @@
 id: hooks-and-events
 title: Hooks and events
 sidebar_label: Hooks and events
+description: Subscribe a plugin to CMDX hooks and events, look up when each one is delivered and the keys in its payload, and see how a handler can stop an operation.
 sidebar_position: 4
 doc_type: reference
 audience: developers

@@ -2,6 +2,7 @@
 id: email
 title: Configure email
 sidebar_label: Email
+description: Configure email for a CMDX install by connecting it to an SMTP server, then send a test email to confirm that the connection works.
 sidebar_position: 3
 doc_type: how-to
 audience: administrators

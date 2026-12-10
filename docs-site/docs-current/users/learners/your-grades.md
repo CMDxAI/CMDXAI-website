@@ -2,6 +2,7 @@
 id: your-grades
 title: See your grades
 sidebar_label: Your grades
+description: Check your grades for each course you are enrolled in, including the scores from quizzes, assignments and other graded learning items.
 sidebar_position: 3
 doc_type: how-to
 audience: users

@@ -2,6 +2,7 @@
 id: upgrade
 title: Upgrade CMDX
 sidebar_label: Upgrade
+description: Upgrade CMDX by moving an existing install to a newer CMDX build, one of the tasks administrators carry out to keep an install running.
 sidebar_position: 4
 doc_type: how-to
 audience: administrators

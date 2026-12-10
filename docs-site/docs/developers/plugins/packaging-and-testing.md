@@ -2,6 +2,7 @@
 id: packaging-and-testing
 title: Package and test a plugin
 sidebar_label: Package and test
+description: Validate, package and test a CMDX plugin before you install it, as part of the plugin guides for developers who build their own plugins.
 sidebar_position: 3
 doc_type: how-to
 audience: developers

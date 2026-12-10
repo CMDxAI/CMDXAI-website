@@ -1,9 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://cmdx.ai/</loc></url>
-  <url><loc>https://cmdx.ai/features</loc></url>
-  <url><loc>https://cmdx.ai/open-source</loc></url>
-  <url><loc>https://cmdx.ai/why-cmdx</loc></url>
-  <url><loc>https://cmdx.ai/download</loc></url>
-  <url><loc>https://cmdx.ai/about</loc></url>
+  <url><loc>https://cmdx.ai/</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://cmdx.ai/features</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://cmdx.ai/open-source</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://cmdx.ai/why-cmdx</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://cmdx.ai/download</loc><lastmod>2026-12-10</lastmod></url>
+  <url><loc>https://cmdx.ai/about</loc><lastmod>2026-12-10</lastmod></url>
 </urlset>

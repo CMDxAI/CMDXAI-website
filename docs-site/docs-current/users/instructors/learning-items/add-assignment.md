@@ -2,6 +2,7 @@
 id: add-assignment
 title: Add an assignment
 sidebar_label: Add an assignment
+description: Add an assignment to a course section so learners can submit text, a file or a link, then set points, a due date and a rubric, and grade it.
 sidebar_position: 5
 doc_type: how-to
 audience: users

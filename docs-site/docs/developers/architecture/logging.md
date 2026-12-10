@@ -2,6 +2,7 @@
 id: logging
 title: Logging
 sidebar_label: Logging
+description: Configure and write CMDX backend logs, with the JSON record format, request context, redaction, body logging and Sentry error reporting.
 sidebar_position: 7
 doc_type: reference
 audience: developers

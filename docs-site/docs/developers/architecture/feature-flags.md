@@ -2,6 +2,7 @@
 id: feature-flags
 title: Feature flags
 sidebar_label: Feature flags
+description: Look up the feature flags the CMDX backend enforces today, such as calendar.calendar_enabled, with their defaults, scopes and resolution order.
 sidebar_position: 6
 doc_type: reference
 audience: developers

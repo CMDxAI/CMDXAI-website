@@ -2,6 +2,7 @@
 id: docs-contribution
 title: Contribute to the docs
 sidebar_label: Docs contribution
+description: Contribute to the CMDX docs by writing, checking and submitting a page for the documentation site, as a developer or other contributor.
 sidebar_position: 3
 doc_type: how-to
 audience: developers
