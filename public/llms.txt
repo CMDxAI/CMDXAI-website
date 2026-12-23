@@ -26,4 +26,5 @@ CMDX covers training management, organization management, training assignment, a
 ## Optional
 
 - [Glossary](https://cmdx.ai/docs/getting-started/glossary)
+- [Privacy policy](https://cmdx.ai/privacy)
 - [Contact](mailto:hello@cmdx.ai)
