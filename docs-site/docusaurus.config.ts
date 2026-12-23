@@ -180,6 +180,7 @@ const config: Config = {
             siteLink('Enterprise services', 'https://cmdx.ai/download#enterprise'),
             siteLink('Talk to our team', 'mailto:hello@cmdx.ai'),
             siteLink('Privacy policy', 'https://cmdx.ai/privacy'),
+            siteLink('Terms of service', 'https://cmdx.ai/terms'),
           ],
         },
       ],

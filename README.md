@@ -2,7 +2,7 @@
 
 Source for [cmdx.ai](https://cmdx.ai), the website of CMDX, an open source, multi-tenant learning management system (LMS) for organizations.
 
-- Marketing pages: static HTML at the repo root (`index.html`, `features.html`, `why-cmdx.html`, `open-source.html`, `download.html`, `about.html`, `privacy.html`), built with Vite. Each page is an entry in `vite.config.ts`.
+- Marketing pages: static HTML at the repo root (`index.html`, `features.html`, `why-cmdx.html`, `open-source.html`, `download.html`, `about.html`, `privacy.html`, `terms.html`), built with Vite. Each page is an entry in `vite.config.ts`.
 - Documentation: Docusaurus site in `docs-site/`, served at [cmdx.ai/docs](https://cmdx.ai/docs/).
 - Static files (robots.txt, sitemap.xml, llms.txt, images): `public/`.
 
