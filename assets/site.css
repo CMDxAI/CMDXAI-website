@@ -146,3 +146,12 @@ button{font-family:inherit}
 .subscribe-status:empty{display:none}
 .contact-err{margin:0;font-size:14px;color:#b3261e}
 .contact-err:empty{display:none}
+
+/* Cookie consent (assets/consent.js) */
+.cookie-banner{position:fixed;left:16px;right:16px;bottom:16px;z-index:60;max-width:1000px;margin:0 auto;padding:20px 24px;border-radius:16px;background:#fff;box-shadow:0 0 0 1px #d0cfd1,0 4px 24px rgba(0,0,0,.18);display:flex;flex-wrap:wrap;align-items:center;gap:16px 32px}
+.cookie-banner p{flex:1 1 360px;margin:0;font-size:15px;line-height:1.5}
+.cookie-banner p a{text-decoration:underline;text-underline-offset:2px}
+.cookie-actions{display:flex;gap:8px}
+.foot-links{display:flex;flex-wrap:wrap;gap:8px 20px}
+.foot-links button{padding:0;border:0;background:none;font-size:inherit;cursor:pointer}
+@media (max-width:480px){.cookie-banner{padding:16px}.cookie-banner p{flex-basis:100%}.cookie-actions{width:100%}.cookie-actions .btn{flex:1}}
