@@ -12,9 +12,16 @@ export default defineConfig({
   build: {
     rollupOptions: {
       // Static multi-page site: every page is its own entry.
-      input: ['index', 'features', 'open-source', 'why-cmdx', 'download', 'about', 'privacy'].map(
-        (p) => path.resolve(__dirname, `${p}.html`),
-      ),
+      input: [
+        'index',
+        'features',
+        'open-source',
+        'why-cmdx',
+        'download',
+        'about',
+        'privacy',
+        'terms',
+      ].map((p) => path.resolve(__dirname, `${p}.html`)),
     },
   },
   resolve: {
